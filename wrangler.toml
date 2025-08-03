@@ -1,0 +1,10 @@
+name = "strats-auth-proxy"
+main = "src/index.js"
+compatibility_date = "2025-08-03"
+
+[observability]
+enabled = true
+
+[[routes]]
+pattern = "strats.eckertalex.dev"
+custom_domain = true
